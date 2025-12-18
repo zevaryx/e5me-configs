@@ -1,0 +1,48 @@
+
+#*# <---------------------- SAVE_CONFIG ---------------------->
+#*# DO NOT EDIT THIS BLOCK OR BELOW. The contents are auto-generated.
+#*#
+#*# [extruder]
+#*# control = pid
+#*# pid_kp = 21.235
+#*# pid_ki = 1.323
+#*# pid_kd = 85.204
+#*#
+#*# [axis_twist_compensation]
+#*# z_compensations = 0.015607, 0.004636, -0.020243
+#*# compensation_start_x = 100.0
+#*# compensation_end_x = 300.0
+#*#
+#*# [heater_bed]
+#*# control = pid
+#*# pid_kp = 51.529
+#*# pid_ki = 0.367
+#*# pid_kd = 1806.750
+#*#
+#*# [scanner model default]
+#*# model_coef = 1.3933008535006342,
+#*# 	1.7370125564356764,
+#*# 	0.7430550992201803,
+#*# 	0.16250771856980664,
+#*# 	0.5811776539323006,
+#*# 	1.1773932845550903,
+#*# 	-0.5500859938405465,
+#*# 	-1.3843052113866294,
+#*# 	0.48125719585711835,
+#*# 	0.7590427720624957
+#*# model_domain = 3.1011864384281406e-07,3.317713291933724e-07
+#*# model_range = 0.200000,5.100000
+#*# model_temp = 41.609133
+#*# model_offset = 0.00000
+#*# model_mode = touch
+#*# model_fw_version = CARTOGRAPHER 5.0.0
+#*#
+#*# [scanner]
+#*# scanner_touch_threshold = 2250
+#*# scanner_touch_speed = 2
+#*#
+#*# [input_shaper]
+#*# shaper_type_x = mzv
+#*# shaper_freq_x = 51.6
+#*# shaper_type_y = mzv
+#*# shaper_freq_y = 41.4
